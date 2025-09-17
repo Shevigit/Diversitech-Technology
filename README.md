@@ -3,7 +3,7 @@ A web platform for interview practice with AI feedback, simulations, and progres
 
 Powered by a TypeScript monorepo with Express, React, and Supabase.
 
-## 🚀 Quick Start
+##  Quick Start
 
 **Required tools:**
 - Node.js 22+ 
@@ -29,25 +29,25 @@ cd ../frontend && cp .env.example .env && cd ../..
 npm run dev
 ```
 
-**That's it!** 🎉
+**That's it!** 
 - Frontend: http://localhost:3000
 - Backend API: http://localhost:3000/api
 - Health check: http://localhost:3001/api/health
 
-## 📋 Table of Contents
+##  Table of Contents
 
-- [🏗️ Architecture Overview](#️-architecture-overview)
-- [🔧 Prerequisites](#-prerequisites)
-- [🗄️ Database Setup (Supabase)](#️-database-setup-supabase)
-- [🖥️ Backend Deployment (Render)](#️-backend-deployment-render)
-- [🌐 Frontend Deployment (Netlify)](#-frontend-deployment-netlify)
-- [🔗 Final Configuration](#-final-configuration)
-- [✅ Testing Your Production Setup](#-testing-your-production-setup)
-- [🛠️ Troubleshooting](#️-troubleshooting)
+- [ Architecture Overview](#️-architecture-overview)
+- [ Prerequisites](#-prerequisites)
+- [ Database Setup (Supabase)](#️-database-setup-supabase)
+- [ Backend Deployment (Render)](#️-backend-deployment-render)
+- [ Frontend Deployment (Netlify)](#-frontend-deployment-netlify)
+- [ Final Configuration](#-final-configuration)
+- [ Testing Your Production Setup](#-testing-your-production-setup)
+- [ Troubleshooting](#️-troubleshooting)
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -130,11 +130,11 @@ CREATE POLICY "Allow all operations on items" ON items
    - **Anon Key**: `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...`
    - **Service Role Key**: `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...` (for production)
 
-> ⚠️ **Keep these credentials secure!** Never commit them to git.
+> ⚠ **Keep these credentials secure!** Never commit them to git.
 
 ---
 
-## 🖥️ Backend Deployment (Render)
+##  Backend Deployment (Render)
 
 ### Step 1: Prepare Your Repository
 
@@ -185,11 +185,11 @@ In the Render dashboard, go to **Environment** tab and add:
 2. Wait for deployment (5-10 minutes)
 3. **Test your backend**: Visit `https://lingo-prep-backend.onrender.com/api/health`
 
-> 📝 **Save your backend URL** - you'll need it for frontend configuration!
+>  **Save your backend URL** - you'll need it for frontend configuration!
 
 ---
 
-## 🌐 Frontend Deployment (Netlify)
+##  Frontend Deployment (Netlify)
 
 ### Step 1: Deploy to Netlify
 
@@ -226,7 +226,7 @@ In Netlify dashboard, go to **Settings** → **Environment Variables**:
 
 ---
 
-## 🔗 Final Configuration
+##  Final Configuration
 
 ### Update CORS Settings
 
@@ -246,7 +246,7 @@ In Netlify dashboard, go to **Settings** → **Environment Variables**:
 
 ---
 
-## ✅ Testing Your Production Setup
+##  Testing Your Production Setup
 
 ### 1. Health Check
 Visit: `https://lingo-prep-backend.onrender.com/api/health`
@@ -268,10 +268,10 @@ Visit: `https://lingo-prep-backend.onrender.com/api/health`
 Visit: `https://lingo-prep.netlify.app`
 
 **Should show:**
-- ✅ Items list loads successfully
-- ✅ Backend status shows "healthy"
-- ✅ Clicking items shows details
-- ✅ No CORS errors in browser console
+-  Items list loads successfully
+-  Backend status shows "healthy"
+-  Clicking items shows details
+-  No CORS errors in browser console
 
 ### 4. Database Verification
 1. Go to **Supabase Dashboard** → **Table Editor**
@@ -280,14 +280,14 @@ Visit: `https://lingo-prep.netlify.app`
 
 ---
 
-## 🎉 Success!
+##  Success!
 
 Your full-stack application is now running in production with:
 
-- ✅ **Frontend** on Netlify with global CDN
-- ✅ **Backend** on Render with auto-scaling
-- ✅ **Database** on Supabase with backups
-- ✅ **HTTPS** enabled everywhere
-- ✅ **Auto-deployment** from GitHub
+-  **Frontend** on Netlify with global CDN
+-  **Backend** on Render with auto-scaling
+-  **Database** on Supabase with backups
+-  **HTTPS** enabled everywhere
+-  **Auto-deployment** from GitHub
 
-*Happy coding! 🚀*
+*Happy coding! *
